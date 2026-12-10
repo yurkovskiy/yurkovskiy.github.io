@@ -30,5 +30,25 @@ export const checklistData = [
             { id: 302, task: "Getters / Setters", completed: false },
             { id: 303, task: "Creating methods: ", completed: false },
         ]
+    },
+    {
+        id: 4, 
+        task: "Browser Object Model (BOM)", 
+        completed: false,
+        subitems: [
+            { id: 401, task: "location object", completed: false },
+            { id: 402, task: "history object", completed: false },
+            { id: 403, task: "etc", completed: false },
+        ]
+    },
+    {
+        id: 5, 
+        task: "Events Handling", 
+        completed: false,
+        subitems: [
+            { id: 501, task: "Phases of Event", completed: false },
+            { id: 502, task: "Event Object", completed: false },
+            { id: 503, task: "Events: mouse / keyboard / ...", completed: false },
+        ]
     }
 ];
